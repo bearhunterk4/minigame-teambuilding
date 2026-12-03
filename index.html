@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hướng dẫn Minigame Teambuilding</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -201,6 +201,13 @@ kbd{display:inline-block;min-width:1.7em;padding:.08em .5em;border:1px solid var
   .media.portrait .frames,.frames{grid-template-columns:1fr 1fr;grid-template-rows:none}
   .media.portrait .frame .pic{aspect-ratio:16/10;flex:none}
   .seg span{display:none}
+  .deck{bottom:4.4rem}
+  .bar{height:4.4rem;padding:0 .8rem calc(env(safe-area-inset-bottom,0px));gap:.5rem;background:rgba(255,255,255,.94);box-shadow:0 -6px 20px -12px rgba(20,18,14,.25)}
+  .nav{width:3.2rem;height:3.2rem;border-radius:10px;border:1px solid var(--border);color:var(--text);background:var(--surface)}
+  .nav svg.i{width:1.5rem;height:1.5rem;stroke-width:1.8}
+  .progress{gap:.4rem}
+  .seg i{height:4px;border-radius:2px}
+  .counter{font-size:1rem;font-weight:500;color:var(--text);min-width:3.2rem}
   .frame .zoom{opacity:1}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
